@@ -1,0 +1,21 @@
+activity_type,risk_score,risk_category,description
+login_failure,5,medium,Failed login attempt
+login_success_unusual_time,7,high,Login at unusual hour
+file_access,3,low,Regular file access
+file_download,6,medium,File download activity
+file_upload,5,medium,File upload activity
+email_send,4,low,Email sent
+email_external,6,medium,Email to external domain
+usb_connect,8,high,USB device connected
+print_document,4,low,Document printed
+database_access,5,medium,Database accessed
+admin_action,7,high,Administrative action performed
+policy_violation,9,critical,Security policy violated
+after_hours_access,7,high,System access after business hours
+bulk_download,9,critical,Large volume file download
+unauthorized_access,10,critical,Access to unauthorized resource
+data_exfiltration,10,critical,Suspected data exfiltration
+account_sharing,8,high,Potential account sharing detected
+privilege_escalation,9,critical,Privilege escalation attempt
+malware_detected,10,critical,Malware or suspicious software detected
+vpn_access,5,medium,VPN connection established
